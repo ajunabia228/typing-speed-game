@@ -122,5 +122,6 @@ const paragraphs = [
   "Knowledge can be communicated, but not wisdom. One can find it, live it, do wonders through it, but one cannot communicate and teach it.",
   "Patience is a quiet kind of courage, the willingness to keep planting seeds in the dark without knowing which ones will grow, and trusting that the morning will show you what the night was quietly building.",
   "The best part of a long journey is rarely the arrival. It's the unplanned stops along the way, the strangers who become friends, and the small moments you almost skipped that end up teaching you who you really are.",
+  "Courage is not the absence of doubt but the decision to move forward while it still whispers in your ear. Every meaningful thing you have ever done began with a quiet yes spoken in the middle of uncertainty.",
   
 ];
