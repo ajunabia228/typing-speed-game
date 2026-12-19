@@ -126,5 +126,6 @@ const paragraphs = [
   "The lights in a city only look effortless from far away. Up close, every glowing window is someone staying up a little later, working a little harder, and hoping that tomorrow will make the sacrifice feel worth it.",
   "Some of the best lessons arrive disguised as inconvenience. The delayed train, the canceled plan, the unanswered call: each one quietly redirects you toward something you would have missed if everything had gone exactly the way you wanted.",
   "Great things are rarely built in a single burst of inspiration. They grow from ordinary mornings, from stubborn patience, and from the quiet decision to keep going long after the excitement has faded.",
+  "Kindness costs nothing and is remembered for years. The stranger who held the door, the friend who listened without judging, the voice that said you could do it: these small gestures become the foundation we quietly build our lives upon.",
   
 ];
