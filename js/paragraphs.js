@@ -129,5 +129,6 @@ const paragraphs = [
   "Kindness costs nothing and is remembered for years. The stranger who held the door, the friend who listened without judging, the voice that said you could do it: these small gestures become the foundation we quietly build our lives upon.",
   "You do not have to see the whole staircase to take the first step. Trust the ground beneath your feet today, and let tomorrow's steps reveal themselves one at a time as you climb.",
   "The days you feel like you are standing still are often the days your roots grow deepest. Growth that lasts rarely makes noise, and the strongest trees are the ones that spent a long season learning to hold the ground before they ever reached for the sky.",
+  "Home is not always a place you can point to on a map. Sometimes it is a voice on the other end of the line, a table with one more chair than you expected, or the warm feeling of being exactly where you are needed.",
   
 ];
