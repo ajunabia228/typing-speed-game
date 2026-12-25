@@ -130,5 +130,6 @@ const paragraphs = [
   "You do not have to see the whole staircase to take the first step. Trust the ground beneath your feet today, and let tomorrow's steps reveal themselves one at a time as you climb.",
   "The days you feel like you are standing still are often the days your roots grow deepest. Growth that lasts rarely makes noise, and the strongest trees are the ones that spent a long season learning to hold the ground before they ever reached for the sky.",
   "Home is not always a place you can point to on a map. Sometimes it is a voice on the other end of the line, a table with one more chair than you expected, or the warm feeling of being exactly where you are needed.",
+  "The best gifts are never the ones wrapped in paper. They are the hours given freely, the patience offered without being asked, and the simple act of showing up for someone when it would have been easier to stay away.",
   
 ];
